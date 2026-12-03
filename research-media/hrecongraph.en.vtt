@@ -1,13 +1,13 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:05.000
-Query across memory tiers
-The current turn looks up relevant memory in recent dialogue or consolidated history.
+Buffer the raw turn in M0
+The raw turn sits in a temporary buffer. The writer selects eligible memory for promotion to M1.
 
 00:00:05.000 --> 00:00:10.000
-Follow a typed relation
-The query about the lab move follows the causal edge to the dedicated power circuit.
+Write an episode and its graph
+M1 writes a Graphiti episode with four evidence fields and source spans. Extracted entity nodes and relation edges are bound back to the episode.
 
 00:00:10.000 --> 00:00:15.000
-Recover the original passage
-The selected edge points back to the dialogue span that supports the reason for the move.
+Consolidate and retrieve
+Eligible memory consolidates to M2. Retrieval follows a matched edge to its source episode and recovers the supporting text span.

@@ -1,13 +1,13 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:05.000
-Initial visual anchor
-A chart question starts from a visual region that may have been read incorrectly.
+Locate the stale anchor
+The example asks which bar is tallest. The baseline keeps attending to B even though C is taller.
 
 00:00:05.000 --> 00:00:10.000
-Revisit the evidence
-Redirect attention to the relevant region and recover the visual cue.
+Blink and Point at a clause boundary
+Blink suppresses consumed visual patches. Point boosts a question-aligned candidate outside the old region. In this mass-preserving example, text attention stays fixed.
 
 00:00:10.000 --> 00:00:15.000
-Check competing answers
-Compare token evidence before adopting the revision or keeping the baseline.
+Check the answer position
+Compare the B and C answer-token readouts at the same prefix. Adopt the candidate only when the self-check supports it.
