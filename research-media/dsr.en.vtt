@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Initial visual anchor
+A chart question starts from a visual region that may have been read incorrectly.
+
+00:00:05.000 --> 00:00:10.000
+Revisit the evidence
+Redirect attention to the relevant region and recover the visual cue.
+
+00:00:10.000 --> 00:00:15.000
+Check competing answers
+Compare token evidence before adopting the revision or keeping the baseline.

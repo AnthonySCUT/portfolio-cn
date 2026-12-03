@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+L1 · Local orientation
+Rotate the pattern inside a patch while its position stays fixed.
+
+00:00:05.000 --> 00:00:10.000
+L2 · Spatial relocation
+Move the patch to a different grid cell while preserving its local pattern.
+
+00:00:10.000 --> 00:00:15.000
+L3 · Spatial phase
+Compare the same patch layout under a shifted decoder coordinate frame.

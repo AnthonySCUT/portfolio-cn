@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Query across memory tiers
+The current turn looks up relevant memory in recent dialogue or consolidated history.
+
+00:00:05.000 --> 00:00:10.000
+Follow a typed relation
+The query about the lab move follows the causal edge to the dedicated power circuit.
+
+00:00:10.000 --> 00:00:15.000
+Recover the original passage
+The selected edge points back to the dialogue span that supports the reason for the move.
